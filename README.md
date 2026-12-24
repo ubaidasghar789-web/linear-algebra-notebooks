@@ -206,7 +206,7 @@ installed. In Colab choose *Runtime → Run all*.
 | Solved Example 4.17 | A basis for a column space | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.17.ipynb) |
 | Solved Example 4.18 | Bases for Null(A) and Row(A) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.18.ipynb) |
 | Solved Example 4.19 | A basis of polynomials | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.19.ipynb) |
-| Solved Example 4.20 | A dependent set of polynomials | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.20.ipynb) |
+| Solved Example 4.20 | Dependent or independent polynomials? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.20.ipynb) |
 | Solved Example 4.21 | Independence of functions (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.21.ipynb) |
 | Application Program 4.5 | Removing redundant features with the pivot columns | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/4.5.ipynb) |
 | Application Program 4.6 | The same signal in two bases: pixels versus cosines | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/4.6.ipynb) |
