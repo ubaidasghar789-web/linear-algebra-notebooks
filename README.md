@@ -1,7 +1,7 @@
 # Linear Algebra and Its Applications: Google Colab notebooks
 
 Free, ready-to-run Python programs for the book **Linear Algebra and Its Applications**
-by Ubaid ur Rehman Asghar and Dr. Abdul Rauf Khan.
+by Dr. Abdul Rauf Khan and Ubaid ur Rehman Asghar.
 
 Every solved example and every application program in the book has its own small QR code.
 The code opens exactly that program in Google Colab; the QR code at the start of a chapter opens
