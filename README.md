@@ -13,10 +13,10 @@ installed. In Colab choose *Runtime → Run all*.
 | Chapter | Topic | Solved examples | Applications | Open in Colab |
 |---|---|---|---|---|
 | 1 | System of Linear Equations | 50 | 11 | [ch01](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch01.ipynb) |
-| 2 | Matrix Algebra | 38 | 11 | [ch02](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch02.ipynb) |
+| 2 | Matrix Algebra | 50 | 15 | [ch02](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch02.ipynb) |
 | 3 | Determinants | 21 | 5 | [ch03](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch03.ipynb) |
-| 4 | Vector Spaces | 39 | 12 | [ch04](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch04.ipynb) |
-| 5 | Eigenvalues and Eigenvectors | 30 | 10 | [ch05](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch05.ipynb) |
+| 4 | Vector Spaces | 51 | 16 | [ch04](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch04.ipynb) |
+| 5 | Eigenvalues and Eigenvectors | 36 | 12 | [ch05](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch05.ipynb) |
 | 6 | Orthogonality and Least Squares | 42 | 14 | [ch06](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch06.ipynb) |
 | 7 | Symmetric Matrices, SVD and PCA | 18 | 6 | [ch07](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch07.ipynb) |
 
@@ -143,6 +143,22 @@ installed. In Colab choose *Runtime → Run all*.
 | Solved Example 2.38 | A two-sector Leontief model | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.38.ipynb) |
 | Application Program 2.10 | Homogeneous transformations of a house | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.10.ipynb) |
 | Application Program 2.11 | The Leontief model | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.11.ipynb) |
+| Solved Example 2.39 | An idempotent matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.39.ipynb) |
+| Solved Example 2.40 | Index of a nilpotent matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.40.ipynb) |
+| Solved Example 2.41 | When is a matrix involutory? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.41.ipynb) |
+| Solved Example 2.42 | Hermitian and skew-Hermitian parts | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.42.ipynb) |
+| Solved Example 2.43 | A unitary matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.43.ipynb) |
+| Solved Example 2.44 | Two equations that force idempotency (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.44.ipynb) |
+| Application Program 2.12 | Quantum gates are Hermitian, unitary and involutory | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.12.ipynb) |
+| Application Program 2.13 | A task graph without cycles has a nilpotent matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.13.ipynb) |
+| Solved Example 2.45 | Doolittle method | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.45.ipynb) |
+| Solved Example 2.46 | Crout method | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.46.ipynb) |
+| Solved Example 2.47 | Cholesky method | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.47.ipynb) |
+| Solved Example 2.48 | Jacobi method | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.48.ipynb) |
+| Solved Example 2.49 | Gauss–Seidel method | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.49.ipynb) |
+| Solved Example 2.50 | Order of the equations and convergence (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.50.ipynb) |
+| Application Program 2.14 | Jacobi against Gauss–Seidel: temperature along a rod | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.14.ipynb) |
+| Application Program 2.15 | Cholesky: generating correlated data | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.15.ipynb) |
 
 </details>
 
@@ -234,6 +250,22 @@ installed. In Colab choose *Runtime → Run all*.
 | Solved Example 4.39 | Rank–nullity for a linear map (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.39.ipynb) |
 | Application Program 4.11 | Rank and nullity of random matrices | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/4.11.ipynb) |
 | Application Program 4.12 | A tiny low-rank recommender | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/4.12.ipynb) |
+| Solved Example 4.40 | Dimensions of the intersection and the sum | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.40.ipynb) |
+| Solved Example 4.41 | When is a union a subspace? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.41.ipynb) |
+| Solved Example 4.42 | Bases of a sum and an intersection | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.42.ipynb) |
+| Solved Example 4.43 | Splitting a vector in a direct sum | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.43.ipynb) |
+| Solved Example 4.44 | Cosets and a quotient space | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.44.ipynb) |
+| Solved Example 4.45 | Possible dimensions (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.45.ipynb) |
+| Application Program 4.13 | What do two groups of features share? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/4.13.ipynb) |
+| Application Program 4.14 | Softmax sees only a coset | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/4.14.ipynb) |
+| Solved Example 4.46 | The complex numbers over two fields | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.46.ipynb) |
+| Solved Example 4.47 | The space Q(sqrt3) over Q | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.47.ipynb) |
+| Solved Example 4.48 | Counting in a finite vector space | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.48.ipynb) |
+| Solved Example 4.49 | Isomorphic spaces and Hom(V,W) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.49.ipynb) |
+| Solved Example 4.50 | A dual basis | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.50.ipynb) |
+| Solved Example 4.51 | Basis of an annihilator (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/4.51.ipynb) |
+| Application Program 4.15 | Hamming code: correcting a wrong bit over Z2 | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/4.15.ipynb) |
+| Application Program 4.16 | A linear functional sorts messages | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/4.16.ipynb) |
 
 </details>
 
@@ -281,6 +313,14 @@ installed. In Colab choose *Runtime → Run all*.
 | Solved Example 5.30 | The power method by hand (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.30.ipynb) |
 | Application Program 5.9 | Markov chain: iterate and compare with the eigenvector | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/5.9.ipynb) |
 | Application Program 5.10 | PageRank from scratch with the power method | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/5.10.ipynb) |
+| Solved Example 5.31 | Eigenvalues of an idempotent matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.31.ipynb) |
+| Solved Example 5.32 | Hermitian matrices have real eigenvalues | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.32.ipynb) |
+| Solved Example 5.33 | Orthogonal matrices | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.33.ipynb) |
+| Solved Example 5.34 | Minimal polynomial | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.34.ipynb) |
+| Solved Example 5.35 | Jordan form and powers | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.35.ipynb) |
+| Solved Example 5.36 | Possible Jordan forms (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.36.ipynb) |
+| Application Program 5.11 | Why orthogonal weights keep a signal alive | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/5.11.ipynb) |
+| Application Program 5.12 | Solving a large system with the minimal polynomial | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/5.12.ipynb) |
 
 </details>
 
