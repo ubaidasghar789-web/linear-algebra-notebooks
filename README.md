@@ -13,7 +13,7 @@ installed. In Colab choose *Runtime → Run all*.
 | Chapter | Topic | Solved examples | Applications | Open in Colab |
 |---|---|---|---|---|
 | 1 | System of Linear Equations | 50 | 11 | [ch01](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch01.ipynb) |
-| 2 | Matrix Algebra | 38 | 13 | [ch02](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch02.ipynb) |
+| 2 | Matrix Algebra | 38 | 11 | [ch02](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch02.ipynb) |
 | 3 | Determinants | 21 | 5 | [ch03](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch03.ipynb) |
 | 4 | Vector Spaces | 39 | 12 | [ch04](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch04.ipynb) |
 | 5 | Eigenvalues and Eigenvectors | 30 | 10 | [ch05](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch05.ipynb) |
@@ -101,9 +101,8 @@ installed. In Colab choose *Runtime → Run all*.
 | Solved Example 2.5 | Symmetric plus skew-symmetric | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.5.ipynb) |
 | Solved Example 2.6 | Powers of a matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.6.ipynb) |
 | Solved Example 2.7 | Counting paths in a network | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.7.ipynb) |
-| Application Program 2.1 | Matrix operations in NumPy | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.1.ipynb) |
-| Application Program 2.2 | Friends of friends: powers of an adjacency matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.2.ipynb) |
-| Application Program 2.3 | An image is a matrix: brightness, contrast and transpose | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.3.ipynb) |
+| Application Program 2.1 | Friends of friends: powers of an adjacency matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.1.ipynb) |
+| Application Program 2.2 | An image is a matrix: brightness, contrast and transpose | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.2.ipynb) |
 | Solved Example 2.8 | Inverse of a 2×2 matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.8.ipynb) |
 | Solved Example 2.9 | Solving a system with A⁻¹ | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.9.ipynb) |
 | Solved Example 2.10 | A singular 2×2 matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.10.ipynb) |
@@ -111,40 +110,39 @@ installed. In Colab choose *Runtime → Run all*.
 | Solved Example 2.12 | A singular 3×3 matrix by row reduction | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.12.ipynb) |
 | Solved Example 2.13 | Using the properties | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.13.ipynb) |
 | Solved Example 2.14 | The Hill cipher: encrypting with K, decrypting with K⁻¹ | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.14.ipynb) |
-| Application Program 2.4 | Inverses with NumPy and SymPy | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.4.ipynb) |
-| Application Program 2.5 | The Hill cipher | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.5.ipynb) |
+| Application Program 2.3 | The Hill cipher | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.3.ipynb) |
 | Solved Example 2.15 | An elementary matrix performs a row operation | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.15.ipynb) |
 | Solved Example 2.16 | Inverses of elementary matrices | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.16.ipynb) |
 | Solved Example 2.17 | Which matrices are elementary? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.17.ipynb) |
 | Solved Example 2.18 | Writing A and A⁻¹ as products of elementary matrices | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.18.ipynb) |
 | Solved Example 2.19 | Finding the elementary matrix between two matrices | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.19.ipynb) |
 | Solved Example 2.20 | Column operations by multiplying on the right | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.20.ipynb) |
-| Application Program 2.6 | Elementary matrices perform row operations | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.6.ipynb) |
-| Application Program 2.7 | Recording Gauss–Jordan as a product of elementary matrices | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.7.ipynb) |
+| Application Program 2.4 | Elementary matrices perform row operations | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.4.ipynb) |
+| Application Program 2.5 | Recording Gauss–Jordan as a product of elementary matrices | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.5.ipynb) |
 | Solved Example 2.21 | Deciding invertibility with the IMT | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.21.ipynb) |
 | Solved Example 2.22 | Singular by inspection | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.22.ipynb) |
 | Solved Example 2.23 | Using the IMT to reason | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.23.ipynb) |
 | Solved Example 2.24 | The inverse of a linear transformation | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.24.ipynb) |
 | Solved Example 2.25 | A 3×3 matrix with a parameter | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.25.ipynb) |
 | Solved Example 2.26 | An ill-conditioned system | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.26.ipynb) |
-| Application Program 2.8 | Checking several IMT statements at once | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.8.ipynb) |
-| Application Program 2.9 | Ill-conditioned matrices and the condition number | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.9.ipynb) |
+| Application Program 2.6 | Checking several IMT statements at once | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.6.ipynb) |
+| Application Program 2.7 | Ill-conditioned matrices and the condition number | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.7.ipynb) |
 | Solved Example 2.27 | Block multiplication | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.27.ipynb) |
 | Solved Example 2.28 | Inverse of a block diagonal matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.28.ipynb) |
 | Solved Example 2.29 | Finding an LU factorisation | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.29.ipynb) |
 | Solved Example 2.30 | Solving a system with the LU factorisation | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.30.ipynb) |
 | Solved Example 2.31 | When a row interchange is needed | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.31.ipynb) |
 | Solved Example 2.32 | Why LU saves time | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.32.ipynb) |
-| Application Program 2.10 | LU factorisation by hand (no pivoting) and by SciPy | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.10.ipynb) |
-| Application Program 2.11 | Factor once, solve many times | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.11.ipynb) |
+| Application Program 2.8 | LU factorisation by hand (no pivoting) and by SciPy | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.8.ipynb) |
+| Application Program 2.9 | Factor once, solve many times | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.9.ipynb) |
 | Solved Example 2.33 | Translation with a matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.33.ipynb) |
 | Solved Example 2.34 | A composite transformation | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.34.ipynb) |
 | Solved Example 2.35 | Order matters | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.35.ipynb) |
 | Solved Example 2.36 | Rotation about a point other than the origin | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.36.ipynb) |
 | Solved Example 2.37 | A 3-D homogeneous transformation | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.37.ipynb) |
 | Solved Example 2.38 | A two-sector Leontief model | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.38.ipynb) |
-| Application Program 2.12 | Homogeneous transformations of a house | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.12.ipynb) |
-| Application Program 2.13 | The Leontief model | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.13.ipynb) |
+| Application Program 2.10 | Homogeneous transformations of a house | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.10.ipynb) |
+| Application Program 2.11 | The Leontief model | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.11.ipynb) |
 
 </details>
 
