@@ -13,12 +13,13 @@ installed. In Colab choose *Runtime → Run all*.
 | Chapter | Topic | Solved examples | Applications | Open in Colab |
 |---|---|---|---|---|
 | 1 | System of Linear Equations | 50 | 11 | [ch01](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch01.ipynb) |
-| 2 | Matrix Algebra | 50 | 15 | [ch02](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch02.ipynb) |
-| 3 | Determinants | 21 | 5 | [ch03](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch03.ipynb) |
+| 2 | Matrix Algebra | 56 | 17 | [ch02](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch02.ipynb) |
+| 3 | Determinants | 27 | 7 | [ch03](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch03.ipynb) |
 | 4 | Vector Spaces | 51 | 16 | [ch04](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch04.ipynb) |
-| 5 | Eigenvalues and Eigenvectors | 36 | 12 | [ch05](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch05.ipynb) |
+| 5 | Eigenvalues and Eigenvectors | 42 | 14 | [ch05](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch05.ipynb) |
 | 6 | Orthogonality and Least Squares | 42 | 14 | [ch06](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch06.ipynb) |
 | 7 | Symmetric Matrices, SVD and PCA | 18 | 6 | [ch07](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch07.ipynb) |
+| 8 | Applications, Numerical Methods and Complex Vectors | 42 | 14 | [ch08](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/notebooks/ch08.ipynb) |
 
 ## One program at a time
 
@@ -159,6 +160,14 @@ installed. In Colab choose *Runtime → Run all*.
 | Solved Example 2.50 | Order of the equations and convergence (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.50.ipynb) |
 | Application Program 2.14 | Jacobi against Gauss–Seidel: temperature along a rod | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.14.ipynb) |
 | Application Program 2.15 | Cholesky: generating correlated data | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.15.ipynb) |
+| Solved Example 2.51 | Reordering rows and columns | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.51.ipynb) |
+| Solved Example 2.52 | All permutation matrices of size 3×3 | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.52.ipynb) |
+| Solved Example 2.53 | A zero pivot: finding PA=LU | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.53.ipynb) |
+| Solved Example 2.54 | Solving a system with PA=LU | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.54.ipynb) |
+| Solved Example 2.55 | Partial pivoting | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.55.ipynb) |
+| Solved Example 2.56 | Why a small pivot is dangerous (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/2.56.ipynb) |
+| Application Program 2.16 | Elimination with and without partial pivoting | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.16.ipynb) |
+| Application Program 2.17 | A good order keeps the factors sparse | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/2.17.ipynb) |
 
 </details>
 
@@ -192,6 +201,14 @@ installed. In Colab choose *Runtime → Run all*.
 | Solved Example 3.20 | Volume of a parallelepiped | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/3.20.ipynb) |
 | Solved Example 3.21 | How a linear map changes area | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/3.21.ipynb) |
 | Application Program 3.5 | Shoelace formula and the area scale factor of a linear map | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/3.5.ipynb) |
+| Solved Example 3.22 | Inversions and signs | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/3.22.ipynb) |
+| Solved Example 3.23 | A 3×3 determinant with all six terms | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/3.23.ipynb) |
+| Solved Example 3.24 | A 4×4 determinant with many zeros | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/3.24.ipynb) |
+| Solved Example 3.25 | Is it a term of the determinant? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/3.25.ipynb) |
+| Solved Example 3.26 | A coefficient without expanding | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/3.26.ipynb) |
+| Solved Example 3.27 | det Aᵀ=det A (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/3.27.ipynb) |
+| Application Program 3.6 | The permutation formula against elimination | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/3.6.ipynb) |
+| Application Program 3.7 | Which sliding puzzles can be solved? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/3.7.ipynb) |
 
 </details>
 
@@ -321,6 +338,14 @@ installed. In Colab choose *Runtime → Run all*.
 | Solved Example 5.36 | Possible Jordan forms (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.36.ipynb) |
 | Application Program 5.11 | Why orthogonal weights keep a signal alive | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/5.11.ipynb) |
 | Application Program 5.12 | Solving a large system with the minimal polynomial | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/5.12.ipynb) |
+| Solved Example 5.37 | A system with two real eigenvalues | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.37.ipynb) |
+| Solved Example 5.38 | A matrix exponential | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.38.ipynb) |
+| Solved Example 5.39 | Imaginary eigenvalues: motion on a circle | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.39.ipynb) |
+| Solved Example 5.40 | A second-order equation | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.40.ipynb) |
+| Solved Example 5.41 | A repeated eigenvalue | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.41.ipynb) |
+| Solved Example 5.42 | For which k is the system stable? (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/5.42.ipynb) |
+| Application Program 5.13 | Three phase portraits and their eigenvalues | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/5.13.ipynb) |
+| Application Program 5.14 | A medicine in the stomach and in the blood | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/5.14.ipynb) |
 
 </details>
 
@@ -415,6 +440,69 @@ installed. In Colab choose *Runtime → Run all*.
 | Solved Example 7.18 | Why the first component has maximum variance (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/7.18.ipynb) |
 | Application Program 7.5 | PCA from scratch, checked against the SVD | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/7.5.ipynb) |
 | Application Program 7.6 | Dimension reduction of student marks in five subjects | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/7.6.ipynb) |
+
+</details>
+
+<details><summary><b>Chapter 8: Applications, Numerical Methods and Complex Vectors</b></summary>
+
+| Program | Title | Colab |
+|---|---|---|
+| Solved Example 8.1 | Writing the incidence matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.1.ipynb) |
+| Solved Example 8.2 | The voltage law | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.2.ipynb) |
+| Solved Example 8.3 | The current law and the loops | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.3.ipynb) |
+| Solved Example 8.4 | Laplacian and spanning trees | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.4.ipynb) |
+| Solved Example 8.5 | A resistor network | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.5.ipynb) |
+| Solved Example 8.6 | Rank and loops (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.6.ipynb) |
+| Application Program 8.1 | Pieces of a network and its spanning trees | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.1.ipynb) |
+| Application Program 8.2 | Finding two communities with the Fiedler vector | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.2.ipynb) |
+| Solved Example 8.7 | Two masses between two walls | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.7.ipynb) |
+| Solved Example 8.8 | A hanging chain | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.8.ipynb) |
+| Solved Example 8.9 | Forces in two bars | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.9.ipynb) |
+| Solved Example 8.10 | A differential equation becomes a linear system | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.10.ipynb) |
+| Solved Example 8.11 | Natural frequencies | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.11.ipynb) |
+| Solved Example 8.12 | Why a supported structure has a solution (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.12.ipynb) |
+| Application Program 8.3 | Dense against sparse: a long elastic string | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.3.ipynb) |
+| Application Program 8.4 | The vibration modes of a chain of masses | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.4.ipynb) |
+| Solved Example 8.13 | Graphical method | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.13.ipynb) |
+| Solved Example 8.14 | Corners are basic solutions | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.14.ipynb) |
+| Solved Example 8.15 | Simplex method | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.15.ipynb) |
+| Solved Example 8.16 | The dual problem and shadow prices | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.16.ipynb) |
+| Solved Example 8.17 | A minimum: the cheapest diet | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.17.ipynb) |
+| Solved Example 8.18 | Special cases (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.18.ipynb) |
+| Application Program 8.5 | Drawing the feasible region | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.5.ipynb) |
+| Application Program 8.6 | Which data centre serves which city? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.6.ipynb) |
+| Solved Example 8.19 | The axes are orthogonal | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.19.ipynb) |
+| Solved Example 8.20 | The square wave | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.20.ipynb) |
+| Solved Example 8.21 | The ramp f(x)=x | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.21.ipynb) |
+| Solved Example 8.22 | An even function: f(x)=&#124;x&#124; | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.22.ipynb) |
+| Solved Example 8.23 | Parseval's identity (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.23.ipynb) |
+| Solved Example 8.24 | A discrete Fourier transform | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.24.ipynb) |
+| Application Program 8.7 | Cleaning a noisy signal with the FFT | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.7.ipynb) |
+| Application Program 8.8 | How fast does a Fourier series converge? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.8.ipynb) |
+| Solved Example 8.25 | Expected value and variance | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.25.ipynb) |
+| Solved Example 8.26 | Independent or not? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.26.ipynb) |
+| Solved Example 8.27 | A covariance matrix from joint probabilities | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.27.ipynb) |
+| Solved Example 8.28 | The risk of a mixture | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.28.ipynb) |
+| Solved Example 8.29 | Total probability and Bayes' rule | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.29.ipynb) |
+| Solved Example 8.30 | Combining two measurements (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.30.ipynb) |
+| Application Program 8.9 | A linear map changes a cloud of points: V becomes AVAᵀ | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.9.ipynb) |
+| Application Program 8.10 | Sensor fusion with weighted least squares | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.10.ipynb) |
+| Solved Example 8.31 | Four norms of one matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.31.ipynb) |
+| Solved Example 8.32 | A symmetric matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.32.ipynb) |
+| Solved Example 8.33 | An ill-conditioned matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.33.ipynb) |
+| Solved Example 8.34 | Small change, large effect | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.34.ipynb) |
+| Solved Example 8.35 | Does the iteration converge? | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.35.ipynb) |
+| Solved Example 8.36 | Three facts about norm A and kappa(A) (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.36.ipynb) |
+| Application Program 8.11 | The condition number predicts the lost digits | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.11.ipynb) |
+| Application Program 8.12 | Scaling the features makes gradient descent fast | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.12.ipynb) |
+| Solved Example 8.37 | Arithmetic of complex numbers | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.37.ipynb) |
+| Solved Example 8.38 | A high power with the polar form | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.38.ipynb) |
+| Solved Example 8.39 | Cube roots | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.39.ipynb) |
+| Solved Example 8.40 | Inner product and length in C^2 | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.40.ipynb) |
+| Solved Example 8.41 | Unitary diagonalisation of a Hermitian matrix | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.41.ipynb) |
+| Solved Example 8.42 | Complex numbers as real matrices (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/examples/8.42.ipynb) |
+| Application Program 8.13 | An AC circuit is a complex linear system | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.13.ipynb) |
+| Application Program 8.14 | The Mandelbrot set | [open](https://colab.research.google.com/github/ubaidasghar789-web/linear-algebra-notebooks/blob/main/applications/8.14.ipynb) |
 
 </details>
 
